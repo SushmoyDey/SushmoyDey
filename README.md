@@ -6,7 +6,7 @@
 
 [![Cavemart](https://img.shields.io/badge/Cavemart-111827?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://cavemart.store)
 [![Glomelo](https://img.shields.io/badge/Glomelo-000000?style=for-the-badge&logo=react&logoColor=white)](https://glomelo.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+[![Portfolio](https://img.shields.io/badge/Facebook-2563EB?style=for-the-badge&logo=vercel&logoColor=white)](https://www.facebook.com/sushmoy.dey.1/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/YOUR_LINKEDIN)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
 
