@@ -81,10 +81,6 @@ I engineer custom e-commerce infrastructure, local-first multi-agent AI workflow
 
 <br />
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SushmoyDey&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&icon_color=58A6FF&text_color=8B949E" alt="Sushmoy Dey GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SushmoyDey&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=8B949E" alt="Sushmoy Dey Top Languages" />
-</div>
 
 ---
 
