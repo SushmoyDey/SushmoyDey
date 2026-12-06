@@ -29,7 +29,7 @@ I engineer custom e-commerce infrastructure, local-first multi-agent AI workflow
 
 | Project | Role / Focus | Architecture & Highlights |
 | :--- | :--- | :--- |
-| **Cavemart** ([cavemart.store](https://cavemart.store) | Founder & Lead Engineer | Custom Next.js 16 + Supabase (PostgreSQL + `pg_cron`) commerce stack with COD & bKash, 3-hour Telegram order approval workflow, first-party Meta CAPI/Pixel deduplication with Safari ITP-resistant `httpOnly` cookie backups, and a Telegram dead-letter queue replay system. |
+| **Cavemart** ([cavemart.store](https://cavemart.store)) | Founder & Lead Engineer | Custom Next.js 16 + Supabase (PostgreSQL + `pg_cron`) commerce stack with COD & bKash, 3-hour Telegram order approval workflow, first-party Meta CAPI/Pixel deduplication with Safari ITP-resistant `httpOnly` cookie backups, and a Telegram dead-letter queue replay system. |
 | **Project VisionQuest** | Multi-Agent Coding System | Harness-agnostic Markdown multi-agent framework built on the Elephant-Goldfish paradigm, orchestrating specialized sub-agents across OpenCode, Claude Code, Freebuff, and Google Antigravity. |
 | **Voice & Audio AI Pipelines** | Local Speech & Agent Ops | Hierarchical voice-controlled multi-agent assistant (local 4B voice layer + cloud orchestration), a local Bengali TTS/voice-conversion stack (`CosyVoice3`, `Silero VAD`, `Whisper`, `edge-tts`), and Dockerized `faster-whisper` dictation & Telegram voice transcription. |
 | **Glomelo** ([glomelo.com](https://glomelo.com)) | Co-Founder · D2C Skincare | Custom Shopify Horizon theme engineering, `robots.txt.liquid` crawl tuning, Schema.org structured data, GA4, GTM, Google Merchant Center, and full-funnel Meta Ads attribution. |
